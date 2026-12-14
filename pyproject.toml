@@ -62,7 +62,7 @@ cloud = ["google-cloud-bigquery-storage>=2.30", "google-cloud-bigquery>=3.20"]
 geoip = ["maxminddb>=2.5"]
 # Market radar: Google Play details pages parsed with JoMingyu/google-play-scraper (MIT),
 # pinned because the radar relies on its page layout. Fetching stays in studio-pulse.
-radar = ["google-play-scraper==1.2.7"]
+radar = ["google-play-scraper==1.4.0"]
 # LLM providers: Gemini on Vertex AI uses google-auth (ADC); Claude uses the official SDK.
 llm = ["google-auth>=2.28"]
 anthropic = ["anthropic>=2.0,<3"]
@@ -80,7 +80,7 @@ dev = [
   "google-auth>=2.28",
   "dlt>=1.32,<2",
   "pyjwt[crypto]>=2.15",
-  "google-play-scraper==1.2.7",
+  "google-play-scraper==1.4.0",
   # reference implementations the statistics are checked against (tests only)
   "scipy>=1.11",
   "statsmodels>=0.14",
